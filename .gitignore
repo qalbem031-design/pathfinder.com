@@ -1,0 +1,9 @@
+node_modules/
+cf-app/node_modules/
+cf-app/.wrangler/
+.wrangler/
+.env
+.env.*
+.DS_Store
+Thumbs.db
+*.zip
